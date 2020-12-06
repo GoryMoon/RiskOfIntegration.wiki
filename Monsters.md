@@ -61,6 +61,7 @@ Additional spawns that isn't as well placed as the others
 | ArtifactShell    | Artifact Reliquary |
 | CaptainMonster   | Captain            |
 | Clayman          | Clay Man           |
+| CommandoMonster  | Commando           |
 | CrocoMonster     | Acrid              |
 | Drone1           | Gunner Drone       |
 | Drone2           | Healing Drone      |
