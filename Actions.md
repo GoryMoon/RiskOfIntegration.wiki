@@ -107,15 +107,15 @@ Spawn monsters close to the player
 
 `team` The team the monster should spawn as, the different ones can be found below
 
-| Elite     |
-|-----------|
-| None      |
-| Fire      |
-| Lightning |
-| Ice       |
-| Poison    |
-| Haunted   |
-| Gold      |
+| Elite     | Names       |
+|-----------|-------------|
+| None      | None        |
+| Fire      | Blazing     |
+| Lightning | Overloading |
+| Ice       | Glacial     |
+| Poison    | Malachite   |
+| Haunted   | Celestine   |
+| Gold      | ?           |
 
 | Team    |
 |---------|
