@@ -3,7 +3,7 @@ The options for the actions and the defaults can be found below, if the fields a
 
 All actions that have numbers as a string support the use of calculation from the event data.
 
-All actions have the `"delay_min"` and `"delay_max"` property that can be used to randomize the time in seconds to delay the action.
+All actions have the `"delay_min"` and `"delay_max"` property that can be used to randomize the time in milliseconds to delay the action.
 
 ## Heal Player
 Heals the player with the amount specified, negative value removes health
