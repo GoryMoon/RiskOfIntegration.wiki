@@ -99,7 +99,7 @@ Emulates a combat shrine at the player
 	"base_credits": "100"
 }
 ```
-`base_credits` The number of credits the spawning is can use, determines the amount and what monster to spawn as it "cost" differently internally, default is a good start.
+`base_credits` The number of credits the spawning can use, determines the amount and what monster to spawn as each monster "cost" differently internally, default is a good start.
 
 ## Spawn Monster
 Spawn monsters close to the player
