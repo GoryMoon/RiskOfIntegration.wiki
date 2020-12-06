@@ -10,7 +10,8 @@ Heals the player with the amount specified, negative value removes health
 ```json
 {
 	"type": "heal_player",
-	"amount": "100"
+	"amount_min": "100",
+	"amount_max": "100",
 }
 ```
 
