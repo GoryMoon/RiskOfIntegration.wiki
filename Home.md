@@ -7,4 +7,4 @@
 4. (Optional) Download and install [DebugToolkit](https://thunderstore.io/package/Harb/DebugToolkit) to make it easier to debug
    * If downloading the `DebugToolkit` this is recommended to open the Console with `F5` [KeyBindForConsole](https://thunderstore.io/package/kristiansja/KeyBindForConsole) 
 
-* ### [Actions](https://github.com/GoryMoon/CraftopiaStreamIntegration/wiki/Actions)
+* ### [Actions](https://github.com/GoryMoon/RiskOfIntegration/wiki/Actions)
