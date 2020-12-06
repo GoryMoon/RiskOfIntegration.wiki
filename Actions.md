@@ -107,7 +107,8 @@ Spawn monsters close to the player
 
 `team` The team the monster should spawn as, the different ones can be found below
 
-| Elite     | Names       |
+#### Elite
+| ID        | Names       |
 |-----------|-------------|
 | None      | None        |
 | Fire      | Blazing     |
@@ -117,7 +118,8 @@ Spawn monsters close to the player
 | Haunted   | Celestine   |
 | Gold      | ?           |
 
-| Team    |
+#### Team
+| ID      |
 |---------|
 | Neutral |
 | Player  |
