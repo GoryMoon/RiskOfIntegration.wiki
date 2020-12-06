@@ -22,7 +22,7 @@ Scales the time making everything go in slow-motion or really fast
 	"type": "time_scale",
 	"scale": "0.5",
 	"duration": 5
-},
+}
 ```
 `scale` The scale to set the time to, 1 is normal
 
@@ -67,7 +67,7 @@ Moves the player with the provided horizontal and vertical force
 	"type": "move_player",
 	"horizontal_force": "40",
 	"vertical_force": "30"
-},
+}
 ```
 `horizontal_force` The max amount of horizontal force to randomize with.
 
@@ -82,6 +82,24 @@ Spreads all the items and the equipment around the player
 }
 ```
 `spread` The spreading force to apply to the items
+
+## Spawn Boss
+Triggers a boss spawn like when the teleporter is activated
+```json
+{
+	"type": "spawn_boss"
+}
+```
+
+## Combat Shrine
+Emulates a combat shrine at the player
+```json
+{
+	"type": "combat_shrine",
+	"base_credits": "100"
+}
+```
+`base_credits` The number of credits the spawning is can use, determines the amount and what monster to spawn as it "cost" differently internally, default is a good start.
 
 ## Spawn Monster
 Spawn monsters close to the player
