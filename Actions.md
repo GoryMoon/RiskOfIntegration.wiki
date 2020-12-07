@@ -101,6 +101,14 @@ Emulates a combat shrine at the player
 ```
 `base_credits` The number of credits the spawning can use, determines the amount and what monster to spawn as each monster "cost" differently internally, default is a good start.
 
+## Mountain Shrine
+Emulates a mountain shrine by increasing the difficulty of the next boss
+```json
+{
+	"type": "mountain_shrine"
+}
+```
+
 ## Spawn Monster
 Spawn monsters close to the player
 ```json
